@@ -5,6 +5,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative base so the built assets resolve correctly on GitHub Pages
+    // regardless of the repository name / subpath.
+    base: './',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
